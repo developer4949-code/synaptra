@@ -1,0 +1,41 @@
+alert_id,alert_date,customer_id,alert_type,amount,risk_score,status,region
+ALT-0001,2026-02-02,CUS-0002,Velocity,675,0.56,Open,East
+ALT-0002,2026-03-03,CUS-0003,Unusual location,850,0.57,Open,North
+ALT-0003,2026-04-04,CUS-0004,Velocity,1025,0.58,Investigating,South
+ALT-0004,2026-05-05,CUS-0005,Unusual location,1200,0.59,Open,West
+ALT-0005,2026-06-06,CUS-0006,Velocity,1375,0.6,Open,East
+ALT-0006,2026-01-07,CUS-0007,Unusual location,1550,0.61,Investigating,North
+ALT-0007,2026-02-08,CUS-0008,Velocity,1725,0.62,Open,South
+ALT-0008,2026-03-09,CUS-0009,Unusual location,1900,0.63,Open,West
+ALT-0009,2026-04-10,CUS-0010,Velocity,2075,0.64,Investigating,East
+ALT-0010,2026-05-11,CUS-0011,Unusual location,2250,0.65,Open,North
+ALT-0011,2026-06-12,CUS-0012,Velocity,2425,0.66,Open,South
+ALT-0012,2026-01-13,CUS-0013,Unusual location,500,0.67,Investigating,West
+ALT-0013,2026-02-14,CUS-0014,Velocity,675,0.68,Open,East
+ALT-0014,2026-03-15,CUS-0015,Unusual location,850,0.69,Open,North
+ALT-0015,2026-04-16,CUS-0016,Velocity,1025,0.7,Investigating,South
+ALT-0016,2026-05-17,CUS-0017,Unusual location,1200,0.71,Open,West
+ALT-0017,2026-06-18,CUS-0018,Velocity,1375,0.72,Open,East
+ALT-0018,2026-01-19,CUS-0019,Unusual location,1550,0.73,Investigating,North
+ALT-0019,2026-02-20,CUS-0020,Velocity,1725,0.74,Open,South
+ALT-0020,2026-03-21,CUS-0021,Unusual location,1900,0.75,Open,West
+ALT-0021,2026-04-22,CUS-0022,Velocity,2075,0.76,Investigating,East
+ALT-0022,2026-05-23,CUS-0023,Unusual location,2250,0.77,Open,North
+ALT-0023,2026-06-24,CUS-0024,Velocity,2425,0.78,Open,South
+ALT-0024,2026-01-25,CUS-0025,Unusual location,500,0.79,Investigating,West
+ALT-0025,2026-02-26,CUS-0026,Velocity,675,0.8,Open,East
+ALT-0026,2026-03-27,CUS-0027,Unusual location,850,0.81,Open,North
+ALT-0027,2026-04-01,CUS-0028,Velocity,1025,0.82,Investigating,South
+ALT-0028,2026-05-02,CUS-0029,Unusual location,1200,0.83,Open,West
+ALT-0029,2026-06-03,CUS-0030,Velocity,1375,0.84,Open,East
+ALT-0030,2026-01-04,CUS-0031,Unusual location,1550,0.85,Investigating,North
+ALT-0031,2026-02-05,CUS-0032,Velocity,1725,0.86,Open,South
+ALT-0032,2026-03-06,CUS-0033,Unusual location,1900,0.87,Open,West
+ALT-0033,2026-04-07,CUS-0034,Velocity,2075,0.88,Investigating,East
+ALT-0034,2026-05-08,CUS-0035,Unusual location,2250,0.89,Open,North
+ALT-0035,2026-06-09,CUS-0036,Velocity,2425,0.9,Open,South
+ALT-0036,2026-01-10,CUS-0001,Unusual location,500,0.91,Investigating,West
+ALT-0037,2026-02-11,CUS-0002,Velocity,675,0.92,Open,East
+ALT-0038,2026-03-12,CUS-0003,Unusual location,850,0.93,Open,North
+ALT-0039,2026-04-13,CUS-0004,Velocity,1025,0.94,Investigating,South
+ALT-0040,2026-05-14,CUS-0005,Unusual location,1200,0.55,Open,West

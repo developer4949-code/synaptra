@@ -1,0 +1,25 @@
+branch_id,branch_name,city,region,month,deposits,loans_originated,customer_satisfaction
+BR-002,Northstar Branch 2,Pune,East,2026-02,1325000,76,0.73
+BR-003,Northstar Branch 3,Bengaluru,North,2026-03,1450000,77,0.74
+BR-004,Northstar Branch 4,Hyderabad,South,2026-04,1575000,78,0.75
+BR-005,Northstar Branch 5,Mumbai,West,2026-05,1700000,79,0.76
+BR-006,Northstar Branch 6,Pune,East,2026-06,1825000,80,0.77
+BR-007,Northstar Branch 7,Bengaluru,North,2026-01,1950000,81,0.78
+BR-008,Northstar Branch 8,Hyderabad,South,2026-02,2075000,82,0.79
+BR-001,Northstar Branch 1,Mumbai,West,2026-03,2200000,83,0.8
+BR-002,Northstar Branch 2,Pune,East,2026-04,2325000,84,0.81
+BR-003,Northstar Branch 3,Bengaluru,North,2026-05,1200000,85,0.82
+BR-004,Northstar Branch 4,Hyderabad,South,2026-06,1325000,86,0.83
+BR-005,Northstar Branch 5,Mumbai,West,2026-01,1450000,87,0.84
+BR-006,Northstar Branch 6,Pune,East,2026-02,1575000,88,0.85
+BR-007,Northstar Branch 7,Bengaluru,North,2026-03,1700000,89,0.86
+BR-008,Northstar Branch 8,Hyderabad,South,2026-04,1825000,90,0.87
+BR-001,Northstar Branch 1,Mumbai,West,2026-05,1950000,91,0.88
+BR-002,Northstar Branch 2,Pune,East,2026-06,2075000,92,0.89
+BR-003,Northstar Branch 3,Bengaluru,North,2026-01,2200000,93,0.9
+BR-004,Northstar Branch 4,Hyderabad,South,2026-02,2325000,94,0.91
+BR-005,Northstar Branch 5,Mumbai,West,2026-03,1200000,95,0.92
+BR-006,Northstar Branch 6,Pune,East,2026-04,1325000,96,0.93
+BR-007,Northstar Branch 7,Bengaluru,North,2026-05,1450000,97,0.94
+BR-008,Northstar Branch 8,Hyderabad,South,2026-06,1575000,98,0.95
+BR-001,Northstar Branch 1,Mumbai,West,2026-01,1700000,99,0.72
