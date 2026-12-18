@@ -35,6 +35,7 @@ export function App() {
   const [notice, setNotice] = useState('')
   const [toast, setToast] = useState('')
   const [decisionActionCreated, setDecisionActionCreated] = useState(false)
+  const [mobileNavOpen, setMobileNavOpen] = useState(false)
 
   const notify = (message: string) => {
     if (message === 'Revenue forecast opened') setView('Forecast detail')
@@ -56,26 +57,26 @@ export function App() {
 
   return (
     <div className="shell">
-      <aside className="sidebar">
+      <aside className={mobileNavOpen ? "sidebar mobile-open" : "sidebar"}>
         <div className="brand">SYNAPTRA<span>·</span></div>
         <nav aria-label="Main navigation">
           {[
             [LayoutDashboard, 'Overview'], [BrainCircuit, 'Investigations'], [Database, 'Data catalog'],
             [BarChart3, 'Forecasts'], [FileText, 'Reports']
           ].map(([Icon, label]) => (
-            <button key={label as string} className={view === label ? 'nav-item active' : 'nav-item'} onClick={() => setView(label as View)}>
+            <button key={label as string} className={view === label ? 'nav-item active' : 'nav-item'} onClick={() => { setView(label as View); setMobileNavOpen(false) }}>
               <Icon size={16} /> <span>{label as string}</span>
             </button>
           ))}
         </nav>
         <div className="sidebar-bottom">
-          <button className={view === 'Workspace settings' ? 'nav-item active' : 'nav-item'} onClick={() => setView('Workspace settings')}><Settings size={16} /> <span>Workspace settings</span></button>
+          <button className={view === 'Workspace settings' ? 'nav-item active' : 'nav-item'} onClick={() => { setView('Workspace settings'); setMobileNavOpen(false) }}><Settings size={16} /> <span>Workspace settings</span></button>
           <div className="workspace-card"><div className="workspace-dot" /> <div><strong>Northstar Retail</strong><small>4 datasets · synced 12m ago</small></div></div>
         </div>
       </aside>
 
       <main className="main">
-        <header className="topbar"><button className="mobile-menu" aria-label="Open navigation"><Menu size={19} /></button><div className="crumb">Northstar Retail <ChevronRight size={14} /> <span>{view}</span></div><div className="top-actions"><button className="icon-button" aria-label="Search" onClick={() => setShowSearch(true)}><Search size={17} /></button><div className="avatar">PK</div></div></header>
+        <header className="topbar"><button className="mobile-menu" aria-label="Toggle navigation" aria-expanded={mobileNavOpen} onClick={() => setMobileNavOpen((open) => !open)}><Menu size={19} /></button><div className="crumb">Northstar Retail <ChevronRight size={14} /> <span>{view}</span></div><div className="top-actions"><button className="icon-button" aria-label="Search" onClick={() => setShowSearch(true)}><Search size={17} /></button><div className="avatar">PK</div></div></header>
 
         {view === 'Overview' && <Overview setQuestion={setQuestion} question={question} runInvestigation={runInvestigation} investigating={investigating} setView={setView} setShowEvidence={setShowEvidence} setShowUpload={setShowUpload} notice={notice} />}
         {view === 'Investigations' && <Investigation question={question || 'Why did revenue decrease this month?'} onBack={() => setView('Overview')} setShowEvidence={setShowEvidence} notify={notify} actionCreated={decisionActionCreated} onCreateAction={() => { setDecisionActionCreated(true); notify('Action created in the decision queue') }} />}
@@ -97,7 +98,7 @@ export function App() {
 
 function Overview({ setQuestion, question, runInvestigation, investigating, setView, setShowEvidence, setShowUpload, notice }: any) {
   return <div className="content">
-    <div className="page-heading"><div><p className="eyebrow">WEDNESDAY, 16 DECEMBER 2026</p><h1>{getGreeting()}, Dabi</h1><p className="muted">Here’s what changed in Northstar Retail.</p></div><div className="heading-actions"><button className="button secondary">Last 30 days⌄</button><button className="button primary" onClick={() => setView('Investigations')}><Plus size={16} /> New question</button></div></div>
+    <div className="page-heading"><div><p className="eyebrow">{new Intl.DateTimeFormat('en-IN', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }).format(new Date()).toUpperCase()}</p><h1>{getGreeting()}, Dabi</h1><p className="muted">Here’s what changed in Northstar Retail.</p></div><div className="heading-actions"><button className="button secondary">Last 30 days⌄</button><button className="button primary" onClick={() => setView('Investigations')}><Plus size={16} /> New question</button></div></div>
     <form className="question-box" onSubmit={runInvestigation}><Sparkles size={20} className="sparkle" /><input value={question} onChange={(e) => setQuestion(e.target.value)} placeholder="Ask why something changed, or what happens next…" /><button disabled={investigating}>{investigating ? 'Analyzing…' : 'Investigate'} <Play size={14} /></button></form>
     {notice && <div className="form-notice">{notice}</div>}
     <div className="stats-grid"><Metric label="Revenue" value="$2.84M" delta="↓ 8.4% vs prior period" negative /><Metric label="Orders" value="18,492" delta="↓ 3.1% vs prior period" negative /><Metric label="Retention" value="72.6%" delta="↑ 1.8% vs prior period" /><Metric label="Data quality" value="96.2%" delta="All sources healthy" /></div>
