@@ -1,0 +1,12 @@
+services:
+  api:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      SYNAPTRA_DATA_DIR: /var/lib/synaptra
+      SYNAPTRA_CORS_ORIGINS: http://localhost:5173
+    volumes:
+      - synaptra-data:/var/lib/synaptra
+volumes:
+  synaptra-data:
