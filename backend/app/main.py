@@ -259,7 +259,7 @@ def analyze_dataset(dataset_id: str, question: str) -> dict[str, Any]:
         "change": round(delta, 2), "change_percent": change_pct,
         "direction": direction, "drivers": drivers,
         "method": "Deterministic monthly aggregation in DuckDB; no LLM-generated numbers.",
-        "sql": (f"SELECT date_trunc('month', {quote_identifier(date_column)}) AS period, "
+        "sql": (f"SELECT date_trunc('month', CAST({quote_identifier(date_column)} AS TIMESTAMP)) AS period, "
                 f"SUM({quote_identifier(metric_column)}) AS value FROM {quote_identifier(table_name)} "
                 f"GROUP BY 1 ORDER BY 1 DESC LIMIT 2"),
         "answer": answer,
